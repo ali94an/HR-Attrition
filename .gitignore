@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.env
+
+# Jupyter/VSCode
+.ipynb_checkpoints/
+.vscode/
+
+# Data you don't want public
+data/
+datasets/
+
+# OS
+.DS_Store
+Thumbs.db
